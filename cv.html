@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="Jingyang Huang">
+    <title>Jingyang Huang — Curriculum Vitae</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="stylesheet.css">
+    <style>
+      @page { size: letter; margin: 0.6in 0.72in; }
+      main { max-width: 56rem; padding: 2rem 1.25rem; margin: auto; }
+      .cv-nav { display: flex; gap: 1.25em; justify-content: flex-end; margin-bottom: 2rem; }
+      header { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 1.5rem; }
+      h1 { font-weight: 400; font-size: 2.25em; margin: 0; }
+      address { font-style: normal; line-height: 1.4; }
+      h2 { border-bottom: 1px solid #8a8a8a; font-size: 1.12em; font-weight: 700; padding: 0 0 0.12em 0.55em; margin: 1em 0 0.4em; }
+      p { margin: 0; }
+      .entry { margin-top: 0.4em; break-inside: avoid; }
+      .dated { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+      .date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .detail { padding-left: 0.9em; }
+      .publication + .publication { margin-top: 0.5em; }
+      footer { text-align: right; margin-top: 1.6em; font-size: 0.85em; color: #555; }
+      @media screen and (max-width: 40rem) {
+        header { display: block; }
+        address { margin-top: 0.4em; }
+        .dated { display: grid; gap: 0; }
+        .date { color: #555; }
+        .entry { margin-top: 0.8em; }
+        .detail { padding-left: 0; }
+      }
+      @media print {
+        body { font-size: 10.2pt; line-height: 1.24; color: #111; }
+        main { max-width: none; padding: 0; }
+        .cv-nav { display: none; }
+        header { margin-bottom: 1.25em; }
+        address { font-size: 0.94em; }
+        a { color: inherit; text-decoration: none; }
+        h2 { break-after: avoid; }
+      }
+      a.workshop-report { color: #185781; text-decoration: underline; text-underline-offset: 0.12em; }
+    </style>
+  </head>
+  <body>
+    <!-- Editable CV. Print with the page's CSS size and browser headers/footers off. -->
+    <main>
+      <nav class="cv-nav" aria-label="CV links">
+        <a href="index.html">Homepage</a>
+        <a href="assets/jingyang-huang-cv.pdf" type="application/pdf">Download PDF</a>
+      </nav>
+      <header>
+        <h1>Jingyang Huang</h1>
+        <address>
+          School of Mathematical Sciences<br>
+          Peking University, Beijing, China<br>
+          <a href="mailto:jyhuang03@stu.pku.edu.cn">jyhuang03@stu.pku.edu.cn</a><br>
+          <a href="https://mistyhuang03.github.io/">mistyhuang03.github.io</a>
+        </address>
+      </header>
+
+      <section>
+        <h2>Education</h2>
+        <p><strong>Peking University</strong></p>
+        <div class="entry detail">
+          <p class="dated"><strong>Ph.D. student in Computational Mathematics</strong><span class="date">2025–present</span></p>
+          <p>Advisor: Sihong Shao</p>
+          <p>Research on stochastic particle methods for high-dimensional partial differential equations.</p>
+        </div>
+        <div class="entry detail">
+          <p class="dated"><strong>B.S. in Information and Computational Sciences</strong><span class="date">2021–2025</span></p>
+          <p>Graduated with honors from the Undergraduate Elite Program in Applied Mathematics and Statistics.</p>
+          <p>Thesis: <em>Learning Wigner Dynamics with a Predictor-Corrector Neural Network</em>.</p>
+          <p>Received an undergraduate research presentation award for the thesis work.</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>Publications and Preprints</h2>
+        <div class="publication entry">
+          <p><a href="https://arxiv.org/abs/2611.20426"><strong>Efficient scheduling of particle annihilation for long-time Wigner simulations</strong></a></p>
+          <div class="detail">
+            <p><strong>Jingyang Huang</strong>, Sihong Shao, and Yuxuan Zhang</p>
+            <p>Preprint, <a href="https://arxiv.org/abs/2611.20426">arXiv:2611.20426</a> (2026).</p>
+          </div>
+        </div>
+        <div class="publication entry">
+          <p><a href="https://doi.org/10.4208/aamm.OA-2025-0150"><strong>Stochastic Particle Method with Birth-Death Dynamics</strong></a></p>
+          <div class="detail">
+            <p><strong>Jingyang Huang</strong>, Zhengyang Lei, and Sihong Shao</p>
+            <p><em>Advances in Applied Mathematics and Mechanics</em> <strong>18</strong>(6), 1860–1889 (2026).</p>
+          </div>
+        </div>
+        <div class="publication entry">
+          <p><a href="https://ccj.pku.edu.cn/article/info?aid=749989351395397"><strong>Equilibrium Analysis of Simple Majority Voting under Network Externalities</strong></a></p>
+          <div class="detail">
+            <p>Haoyang Ye, <strong>Jingyang Huang</strong>, and Fanqi Shi</p>
+            <p><em>Economic Science</em> <strong>47</strong>(5), 119–137 (2025). In Chinese.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Selected Honors and Awards</h2>
+        <p class="entry dated"><span><a href="https://math.pku.edu.cn/yjs/yjsmd/bca68fa17913448b9d7373303cab30bd.htm"><strong>Presidential Scholarship for Doctoral Students</strong></a>, Peking University</span><span class="date">2026–2027</span></p>
+        <p class="entry dated"><span>Outstanding Graduate of Beijing Institutions of Higher Education</span><span class="date">2025</span></p>
+        <div class="entry">
+          <p class="dated"><strong><a href="https://yau-contest.com/en/show-86-69.html">S.-T. Yau College Student Mathematics Contest</a></strong><span class="date">2024</span></p>
+          <p class="detail">Silver Medal, Chia-Chiao Lin Award (Applied Mathematics and Computational Mathematics)</p>
+          <p class="detail">Bronze Medal, team competition (Peking University)</p>
+        </div>
+        <div class="entry">
+          <p class="dated"><span><strong>Grand Prize</strong>, Peking University “Challenge Cup”</span><span class="date">2024</span></p>
+          <p class="detail">May Fourth Youth Science Award for joint research on voting under network externalities.</p>
+        </div>
+        <p class="entry dated"><span>National Second Prize, <a href="https://en.mcm.edu.cn/">Contemporary Undergraduate Mathematical Contest in Modeling</a></span><span class="date">2023</span></p>
+        <p class="entry dated"><span>Silver Medal, <a href="https://www.cms.org.cn/upload/editor/file/20201129/29103613863.pdf">36th Chinese Mathematical Olympiad</a></span><span class="date">2020</span></p>
+      </section>
+
+      <section>
+        <h2>Teaching</h2>
+        <p><strong>Teaching Assistant</strong>, School of Mathematical Sciences, Peking University</p>
+        <p class="detail dated"><span>Mathematical Analysis III (recitations every two weeks)</span><span class="date">Fall 2026</span></p>
+        <p class="detail dated"><span>Mathematical Analysis II (weekly recitations)</span><span class="date">Spring 2026</span></p>
+        <p class="detail dated"><span>Mathematical Analysis I (weekly recitations)</span><span class="date">Fall 2025</span></p>
+      </section>
+
+      <section>
+        <h2>Conferences and Workshops Attended</h2>
+        <p class="entry dated"><span><a href="https://www.mathunion.org/icm/icm-2026">International Congress of Mathematicians (ICM)</a>, Philadelphia, USA</span><span class="date">July 2026</span></p>
+        <div class="entry">
+          <p class="dated"><span><a class="workshop-report" href="https://www.huawei.com/en/media-center/tech-cares/2024/paris-math-masterclass" title="Read Huawei’s report on the workshop">China-France Mathematics Workshop</a>, Paris, France</span><span class="date">September 2024</span></p>
+          <p class="detail">Lagrange Mathematics and Computing Research Center, Huawei</p>
+        </div>
+      </section>
+      <footer>Updated November 2026</footer>
+    </main>
+  </body>
+</html>

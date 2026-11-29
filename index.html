@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="author" content="Jingyang Huang">
+    <meta name="description" content="Jingyang Huang is a second-year PhD student in computational mathematics at Peking University working on stochastic particle methods for high-dimensional partial differential equations.">
+    <title>Jingyang Huang · 黄婧扬</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="stylesheet.css?v=square-thumbnails">
+  </head>
+  <body>
+    <main class="page homepage">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Jingyang Huang <span lang="zh-CN">黄婧扬</span></h1>
+          <p>I'm a second-year PhD student in computational mathematics at Peking University, advised by <a href="http://scholar.pku.edu.cn/ssh">Professor Sihong Shao</a>. My primary research interest lies in stochastic particle methods (SPM), an adaptive numerical method for high-dimensional partial differential equations, where particle motion and generation ensure consistency and accuracy, and particle annihilation performs to reduce&nbsp;cost.</p>
+          <p>I analyze approximation errors in particle systems with annihilation [<a href="#pa-scheduling" aria-label="Reference 1: Efficient scheduling of particle annihilation for long-time Wigner simulations">1</a>, <a href="#birth-death" aria-label="Reference 2: Stochastic Particle Method with Birth-Death Dynamics">2</a>]. This analysis explains how annihilation affects long-time stability and accuracy and helps design algorithms to push the accuracy–efficiency Pareto frontier.</p>
+          <p>Applications include the Wigner equation in quantum mechanics, the Allen–Cahn equation in phase-field models of materials, and the Hamilton–Jacobi–Bellman equation in control theory. Our ongoing work will extend SPM to more realistic high-dimensional problems. If these ideas connect with your work, I'd be glad to hear from you.</p>
+          <nav class="bio-links" aria-label="Contact and sections">
+            <a href="mailto:jyhuang03@stu.pku.edu.cn">Email</a>
+            <span aria-hidden="true">/</span>
+            <a href="assets/jingyang-huang-cv.pdf" type="application/pdf" aria-label="Jingyang Huang’s curriculum vitae (PDF)">CV</a>
+            <span aria-hidden="true">/</span>
+            <a href="#research">Research</a>
+            <span aria-hidden="true">/</span>
+            <a href="#teaching">Teaching</a>
+          </nav>
+        </div>
+        <figure class="bio-photo portrait">
+          <a href="assets/jingyang-huang.jpg" aria-label="View the full portrait of Jingyang Huang">
+            <img src="assets/jingyang-huang.jpg" width="1898" height="2659" alt="Jingyang Huang">
+          </a>
+        </figure>
+      </header>
+
+      <section id="research" aria-labelledby="research-heading">
+        <div class="section-header"><h2 id="research-heading">Research</h2></div>
+        <div class="papers">
+          <article class="paper highlighted" id="pa-scheduling">
+            <div class="paper-media">
+              <a href="assets/wigner-bias-variance.png" aria-label="Enlarge the bias–variance plot">
+                <figure>
+                  <img src="assets/wigner-bias-variance.png" alt="As the annihilation interval increases, squared bias falls and variance rises in the Gaussian barrier benchmark.">
+                  <figcaption>Bias-variance trade-off</figcaption>
+                </figure>
+              </a>
+            </div>
+            <div class="paper-info">
+              <h3><a class="papertitle" href="https://arxiv.org/abs/2611.20426">Efficient scheduling of particle annihilation for long-time Wigner simulations</a></h3>
+              <div class="paper-authors"><strong>Jingyang Huang</strong>, Sihong Shao, Yuxuan Zhang</div>
+              <div class="paper-venue"><em>arXiv preprint</em>, November 2026</div>
+              <div class="paper-links"><a href="https://arxiv.org/abs/2611.20426" aria-label="Wigner scheduling paper on arXiv">arXiv</a> / <a href="https://arxiv.org/pdf/2611.20426" aria-label="Wigner scheduling paper PDF">PDF</a></div>
+              <p class="paper-desc">Particle annihilation (PA) is indispensable for long-time Wigner simulations, yet its frequency is usually set empirically. How should PA be scheduled to balance accuracy and efficiency? The need of systematic guidance also raises the question: How does PA frequency affect error accumulation in long-time WBRW simulations? You can find clear answer in the paper.</p>
+            </div>
+          </article>
+
+          <article class="paper highlighted" id="birth-death">
+            <div class="paper-media">
+              <a href="assets/signed-particles.png" aria-label="Enlarge the signed-particle distribution from the Allen–Cahn simulation">
+                <figure>
+                  <img src="assets/particle-detail.png" width="528" height="419" alt="A sample of 1,000 signed particles from the six-dimensional Allen–Cahn simulation, with positive weights in gold and negative weights in blue.">
+                  <figcaption>Particle approximations</figcaption>
+                </figure>
+              </a>
+            </div>
+            <div class="paper-info">
+              <h3><a class="papertitle" href="https://www.global-sci.com/aamm/article/view/24321">Stochastic Particle Method with Birth-Death Dynamics</a></h3>
+              <div class="paper-authors"><strong>Jingyang Huang</strong>, Zhengyang Lei, Sihong Shao</div>
+              <div class="paper-venue"><em>Advances in Applied Mathematics and Mechanics</em>, 18(6), 1860–1889, 2026</div>
+              <div class="paper-links"><a href="https://doi.org/10.4208/aamm.OA-2025-0150" aria-label="Birth-death paper DOI">DOI</a> / <a href="https://arxiv.org/abs/2506.20201" aria-label="Birth-death paper on arXiv">arXiv</a> / <a href="https://arxiv.org/pdf/2506.20201" aria-label="Birth-death preprint PDF">preprint PDF</a></div>
+              <p class="paper-desc">For high-dimensional nonlinear PDEs, SPM resamples particles at each time step to follow importance sampling principle. Can we make it with less resampling? The improvement lies in an active birth–death dynamics. Incremental particles are born, and resampling occurs only when capacity is exceeded. Error estimates and Allen-Cahn benchmarks show the efficiency.</p>
+            </div>
+          </article>
+          <article class="paper" id="majority-voting">
+            <div class="paper-media">
+              <a href="assets/core-periphery-network.png" aria-label="Enlarge the core–periphery network from Figure 1(b), page 127">
+                <figure>
+                  <img src="assets/core-periphery-network.png" alt="Three core voters form a triangle. Each is connected to one peripheral voter.">
+                  <figcaption>Core–periphery graph</figcaption>
+                </figure>
+              </a>
+            </div>
+            <div class="paper-info">
+              <h3><a class="papertitle" href="https://ccj.pku.edu.cn/article/info?aid=749989351395397">Equilibrium Analysis of Simple Majority Voting under Network Externalities</a></h3>
+              <div class="paper-authors">Haoyang Ye, <strong>Jingyang Huang</strong>, Fanqi Shi</div>
+              <div class="paper-venue"><em>Economic Science</em>, 47(5), 119–137, 2025</div>
+              <div class="paper-links"><a href="https://ccj.pku.edu.cn/article/info?aid=749989351395397">Journal page</a> / <a href="https://ccj.pku.edu.cn/Article/DownLoad?id=749989351395397&amp;type=ArticleFile" aria-label="Read the majority voting paper in Chinese (PDF)">PDF (in Chinese)</a> · DOI: 10.12088/PKU.jjkx.2025.05.06</div>
+              <p class="paper-desc">When voting is costly and voters care about their neighbors’ payoffs, who votes and who abstains? We characterize equilibria using two thresholds and show how network structure affects the existence of a symmetric equilibrium.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="teaching" class="teaching" aria-labelledby="teaching-heading">
+        <h2 id="teaching-heading">Teaching</h2>
+        <ul class="teaching-courses">
+          <li>
+            <div class="course-heading">
+              <h3><a href="teaching/analysis-iii.html" hreflang="zh-CN">Mathematical Analysis III</a></h3>
+              <span class="course-term">Fall 2026</span>
+            </div>
+            <p>Teaching Assistant, Peking University<br>Instructor: Guanxiang Wang</p>
+            <p class="course-description">I lead exercise classes every two weeks in this core course for second-year mathematics majors.</p>
+          </li>
+          <li>
+            <div class="course-heading">
+              <h3><a href="teaching/analysis-ii.html" hreflang="zh-CN">Mathematical Analysis II</a></h3>
+              <span class="course-term">Spring 2026</span>
+            </div>
+            <p>Teaching Assistant, Peking University<br>Instructor: Jiazhong Yang</p>
+            <p class="course-description">I led weekly exercise classes in this core course for first-year mathematics majors.</p>
+          </li>
+          <li>
+            <div class="course-heading">
+              <h3><a href="teaching/analysis-i.html" hreflang="zh-CN">Mathematical Analysis I</a></h3>
+              <span class="course-term">Fall 2025</span>
+            </div>
+            <p>Teaching Assistant, Peking University<br>Instructor: Jiazhong Yang</p>
+            <p class="course-description">I led weekly exercise classes in this core course for first-year mathematics majors.</p>
+          </li>
+        </ul>
+      </section>
+      <footer class="site-footer">Website template by <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.</footer>
+    </main>
+  </body>
+</html>
