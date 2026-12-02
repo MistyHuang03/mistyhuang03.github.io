@@ -46,6 +46,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .bio-text { flex: 1; min-width: 0; padding: 2.5%; container-type: inline-size; }
 @media (min-width: 641px) {
   html:lang(en) .bio-text { padding-inline-end: 1.25%; }
+  .paper-info { align-self: start; }
 }
 .name { margin: 0 0 20px; font-size: 32px; font-weight: 400; line-height: 1.3; text-align: center; }
 .name span { display: inline-block; font-size: 0.69em; vertical-align: 0.06em; }
@@ -67,10 +68,18 @@ h2 { margin: 0; font-size: 24px; font-weight: 400; }
 .paper-media figcaption { padding-bottom: 4px; color: var(--text-muted); font-size: 0.75rem; line-height: 1.3; text-align: center; }
 .paper-media img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; padding: 2.5%; background: white; }
 .paper-media figure img { height: 100%; min-height: 0; aspect-ratio: auto; }
-.paper-media a, .bio-photo > a { display: block; }
+#undergraduate-thesis figure { grid-template-rows: 1fr; }
+#undergraduate-thesis figure > * { grid-area: 1 / 1; }
+#undergraduate-thesis .paper-media img { padding: 0; }
+#undergraduate-thesis figcaption {
+  align-self: end;
+  color: #151515;
+  text-shadow: 0 0 2px rgb(255 255 255 / 80%);
+}
 .paper-info { grid-column: 2; padding: 10px 16px 10px 8px; font-size: var(--entry-text-size); line-height: 1.42; }
 .paper-info h3 { margin: 0 0 3px; font: inherit; line-height: 1.32; }
 .papertitle { font-size: var(--entry-title-size); font-weight: 700; }
+span.papertitle { color: var(--accent); }
 .paper-authors strong { white-space: nowrap; }
 .paper-links { color: var(--text-muted); }
 .paper-desc { margin: 8px 0 0; }
@@ -112,4 +121,6 @@ h2 { margin: 0; font-size: 24px; font-weight: 400; }
   html:lang(en) .paper-media { width: 96px; }
   .paper-info { padding: 0; }
   .paper-desc { clear: both; }
+  #undergraduate-thesis { display: grid; align-items: center; }
+  #undergraduate-thesis .paper-media { width: auto; padding: 0 12px 0 0; }
 }
