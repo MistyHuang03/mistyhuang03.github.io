@@ -43,7 +43,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
   font-size: var(--entry-title-size);
 }
 .bio { display: flex; align-items: center; }
-.bio-text { flex: 1; min-width: 0; padding: 2.5%; }
+.bio-text { flex: 1; min-width: 0; padding: 2.5%; container-type: inline-size; }
 @media (min-width: 641px) {
   html:lang(en) .bio-text { padding-inline-end: 1.25%; }
 }
@@ -101,6 +101,10 @@ h2 { margin: 0; font-size: 24px; font-weight: 400; }
   .paper-info { padding: 8px 10px 8px 2px; }
   .paper-media { padding: 11px 8px; }
   .site-footer { padding: 0 8px; }
+}
+@container (max-width: 400px) {
+  .bio-links { flex-wrap: wrap; row-gap: 0; }
+  .bio-links-break { flex-basis: 100%; height: 0; overflow: hidden; }
 }
 @media (max-width: 420px) {
   .paper { display: block; padding: 14px 12px; }
