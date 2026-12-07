@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="author" content="黄婧扬">
+    <meta name="description" content="黄婧扬，北京大学计算数学二年级博士生，研究高维偏微分方程的随机粒子方法。">
+    <title>黄婧扬 · Jingyang Huang</title>
+    <link rel="alternate" hreflang="en" href="./">
+    <link rel="alternate" hreflang="zh-CN" href="zh.html">
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="stylesheet.css?v=bilingual">
+  </head>
+  <body>
+    <main class="page homepage">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">黄婧扬 <span lang="en">Jingyang Huang</span></h1>
+          <p>我是北京大学计算数学专业二年级博士生，师从<a href="http://scholar.pku.edu.cn/ssh">邵嗣烘教授</a>。我的主要研究方向是<strong>随机粒子方法（SPM）</strong>。这是一类用于求解<strong>高维偏微分方程</strong>的自适应数值方法，其中粒子随解而动，在不足之处生成，在冗余之处湮灭。</p>
+          <p>我主要分析带湮灭机制的粒子系统的<strong>逼近误差</strong>[<a href="#paper-1" aria-label="参考文献 1">1</a>, <a href="#paper-2" aria-label="参考文献 2">2</a>]。这类分析说明粒子湮灭如何影响长时间演化的稳定性与精度，并据此设计算法，进一步推进<strong>精度与效率的 Pareto 前沿</strong>。</p>
+          <p>具体应用包括量子力学中的 <strong>Wigner 方程</strong>、材料相场模型中的 <strong>Allen-Cahn 方程</strong>以及控制论中的 <strong>Hamilton-Jacobi-Bellman 方程</strong>。目前我们正将随机粒子方法拓展到更贴近实际的高维问题。如果你的研究与这些方向有交集，欢迎随时联系交流。</p>
+          <nav class="bio-links" aria-label="联系方式与栏目">
+            <a href="mailto:jyhuang03@stu.pku.edu.cn">邮箱</a>
+            <span aria-hidden="true">/</span>
+            <a href="assets/jingyang-huang-cv.pdf" type="application/pdf" aria-label="黄婧扬的简历（PDF）">简历 (CV)</a>
+            <span aria-hidden="true">/</span>
+            <a href="https://scholar.google.com/citations?user=x_eLl8MAAAAJ&amp;hl=zh-CN" rel="me" lang="en">Google Scholar</a>
+            <span class="bio-links-break" aria-hidden="true">/</span>
+            <a href="#research">科研</a>
+            <span aria-hidden="true">/</span>
+            <a href="#teaching">教学</a>
+            <span aria-hidden="true">/</span>
+            <a href="#links">友链</a>
+            <span aria-hidden="true">/</span>
+            <a href="./" lang="en" hreflang="en">English</a>
+          </nav>
+        </div>
+        <figure class="bio-photo portrait">
+          <img src="assets/jingyang-huang.jpg" width="1898" height="2659" alt="黄婧扬">
+        </figure>
+      </header>
+
+      <section id="research" aria-labelledby="research-heading">
+        <div class="section-header"><h2 id="research-heading">科研</h2></div>
+        <div class="papers">
+          <article class="paper highlighted" id="paper-1">
+            <div class="paper-media">
+              <figure>
+                <img src="assets/wigner-bias-variance.png" alt="在高斯势垒算例中，随着粒子湮灭间隔增大，平方偏差下降而方差上升。">
+                <figcaption>偏差与方差权衡</figcaption>
+              </figure>
+            </div>
+            <div class="paper-info">
+              <h3 lang="en"><a class="papertitle" href="https://arxiv.org/abs/2611.20426">Efficient scheduling of particle annihilation for long-time Wigner simulations</a></h3>
+              <div class="paper-authors"><strong>黄婧扬</strong>、邵嗣烘、张宇轩</div>
+              <div class="paper-venue"><em>arXiv 预印本</em>，2026 年 11 月</div>
+              <div class="paper-links"><a href="https://arxiv.org/abs/2611.20426" aria-label="粒子湮灭调度论文的 arXiv 页面">arXiv</a> / <a href="https://arxiv.org/pdf/2611.20426" aria-label="粒子湮灭调度论文 PDF">PDF</a></div>
+              <p class="paper-desc">粒子湮灭（PA）是长时间 Wigner 模拟中必不可少的步骤，但执行频率通常全凭经验设定。怎样安排湮灭时机才能兼顾精度和效率？而要给出系统指导，还必须弄清一个问题：在长时间 WBRW 模拟中，湮灭频率怎样影响误差累积？论文由此说明 PA 能够将指数方差上界压到线性，并给出了根据势能强度自适应调度 PA 的方案。</p>
+            </div>
+          </article>
+          <article class="paper highlighted" id="paper-2">
+            <div class="paper-media">
+              <figure>
+                <img src="assets/particle-detail.png" width="528" height="419" alt="六维 Allen-Cahn 方程模拟中抽取的 1000 个带符号粒子，金色表示正权，蓝色表示负权。">
+                <figcaption>粒子逼近</figcaption>
+              </figure>
+            </div>
+            <div class="paper-info">
+              <h3 lang="en"><a class="papertitle" href="https://www.global-sci.com/aamm/article/view/24321">Stochastic Particle Method with Birth-Death Dynamics</a></h3>
+              <div class="paper-authors"><strong>黄婧扬</strong>、雷正阳、邵嗣烘</div>
+              <div class="paper-venue" lang="en"><em>Advances in Applied Mathematics and Mechanics</em>, 18(6), 1860–1889, 2026</div>
+              <div class="paper-links"><a href="https://doi.org/10.4208/aamm.OA-2025-0150" aria-label="生灭动力学论文 DOI">DOI</a> / <a href="https://arxiv.org/abs/2506.20201" aria-label="生灭动力学论文的 arXiv 页面">arXiv</a> / <a href="https://arxiv.org/pdf/2506.20201" aria-label="生灭动力学论文的预印本 PDF">预印本 PDF</a></div>
+              <p class="paper-desc">求解高维非线性偏微分方程时，随机粒子方法为了遵循重要性采样原则，通常在每个时间步都要重采样。能否减少重采样次数？我们的改进是引入主动生灭动力学：增量粒子按需生成，只在粒子数超出容量上限时才触发重采样。误差估计与 Allen-Cahn 方程数值算例验证了该方法的效率。</p>
+            </div>
+          </article>
+          <article class="paper" id="undergraduate-thesis">
+            <div class="paper-media">
+              <figure>
+                <img src="assets/wigner-thesis-2d.png" width="464" height="464" alt="高斯势垒散射过程中，神经网络在 1 fs 时刻预测的二维 Wigner 函数。">
+                <figcaption>Wigner 函数快照</figcaption>
+              </figure>
+            </div>
+            <div class="paper-info">
+              <h3><span class="papertitle">求解 Wigner 动力学的预估-矫正神经网络方法</span></h3>
+              <div lang="en"><em>Learning Wigner Dynamics with a Predictor-Corrector Neural Network</em></div>
+              <div class="paper-authors"><strong>黄婧扬</strong>（指导教师：邵嗣烘）</div>
+              <div class="paper-venue">本科毕业论文（英文版整理中）</div>
+              <p class="paper-desc">一种面向 Wigner 方程求解的神经网络方法。</p>
+            </div>
+          </article>
+          <article class="paper" id="majority-voting">
+            <div class="paper-media">
+              <figure>
+                <img src="assets/core-periphery-network.png" alt="三名核心选民构成一个三角形，每人各连接一名边缘选民。">
+                <figcaption>核心-边缘网络</figcaption>
+              </figure>
+            </div>
+            <div class="paper-info">
+              <h3><a class="papertitle" href="https://ccj.pku.edu.cn/article/info?aid=749989351395397">网络外部性下简单多数投票的均衡分析</a></h3>
+              <div class="paper-authors">叶昊洋、<strong>黄婧扬</strong>、石凡奇</div>
+              <div class="paper-venue">《经济科学》，47(5), 119–137, 2025</div>
+              <div class="paper-links"><a href="https://ccj.pku.edu.cn/article/info?aid=749989351395397">期刊页</a> / <a href="https://ccj.pku.edu.cn/Article/DownLoad?id=749989351395397&amp;type=ArticleFile">中文 PDF</a> · DOI: 10.12088/PKU.jjkx.2025.05.06</div>
+              <p class="paper-desc">当投票存在成本且选民在意邻居的收益时，谁会投票、谁会弃权？我们用两个阈值刻画了投票均衡，并说明网络结构如何影响对称均衡的存在性。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="teaching" class="teaching" aria-labelledby="teaching-heading">
+        <h2 id="teaching-heading">教学</h2>
+        <ul class="teaching-courses">
+          <li>
+            <div class="course-heading">
+              <h3><a href="teaching/analysis-iii.html">数学分析 III</a></h3>
+              <span class="course-term">2026 年秋季</span>
+            </div>
+            <p>北京大学，助教<br>主讲教师：王冠香</p>
+            <p class="course-description">面向数学专业二年级本科生的核心基础课，我负责每两周一次的习题课。</p>
+          </li>
+          <li>
+            <div class="course-heading">
+              <h3><a href="teaching/analysis-ii.html">数学分析 II</a></h3>
+              <span class="course-term">2026 年春季</span>
+            </div>
+            <p>北京大学，助教<br>主讲教师：杨家忠</p>
+            <p class="course-description">面向数学专业一年级本科生的核心基础课，我负责每周一次的习题课。</p>
+          </li>
+          <li>
+            <div class="course-heading">
+              <h3><a href="teaching/analysis-i.html">数学分析 I</a></h3>
+              <span class="course-term">2025 年秋季</span>
+            </div>
+            <p>北京大学，助教<br>主讲教师：杨家忠</p>
+            <p class="course-description">面向数学专业一年级本科生的核心基础课，我负责每周一次的习题课。</p>
+          </li>
+        </ul>
+      </section>
+      <section id="links" class="links" aria-labelledby="links-heading">
+        <h2 id="links-heading">友链</h2>
+        <p><a href="https://yhyfhgs.github.io/">叶昊洋 <span lang="en">(Haoyang Ye)</span></a> · 《网络外部性下简单多数投票的均衡分析》一文的合作者。</p>
+      </section>
+      <footer class="site-footer">网站模板改自 <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>。</footer>
+    </main>
+  </body>
+</html>
