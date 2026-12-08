@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="author" content="黄婧扬">
+    <title>黄婧扬 — 个人简历</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="stylesheet.css">
+    <style>
+      @page { size: letter; margin: 0.6in 0.72in; }
+      main { max-width: 56rem; padding: 2rem 1.25rem; margin: auto; }
+      .cv-nav { display: flex; gap: 1.25em; justify-content: flex-end; margin-bottom: 2rem; }
+      header { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 1.5rem; }
+      h1 { font-weight: 400; font-size: 2.25em; margin: 0; }
+      address { font-style: normal; line-height: 1.4; }
+      h2 { border-bottom: 1px solid #8a8a8a; font-size: 1.12em; font-weight: 700; padding: 0 0 0.12em 0.55em; margin: 1em 0 0.4em; }
+      p { margin: 0; }
+      .entry { margin-top: 0.4em; break-inside: avoid; }
+      .dated { display: flex; justify-content: space-between; align-items: baseline; gap: 1em; }
+      .date { white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .detail { padding-left: 0.9em; }
+      .publication + .publication { margin-top: 0.5em; }
+      footer { text-align: right; margin-top: 1.6em; font-size: 0.85em; color: #555; }
+      @media screen and (max-width: 40rem) {
+        header { display: block; }
+        address { margin-top: 0.4em; }
+        .dated { display: grid; gap: 0; }
+        .date { color: #555; }
+        .entry { margin-top: 0.8em; }
+        .detail { padding-left: 0; }
+      }
+      @media print {
+        body { font-size: 10.2pt; line-height: 1.24; color: #111; }
+        main { max-width: none; padding: 0; }
+        .cv-nav { display: none; }
+        header { margin-bottom: 1.25em; }
+        address { font-size: 0.94em; }
+        a { color: inherit; text-decoration: none; }
+        h2 { break-after: avoid; }
+      }
+      a.workshop-report { color: #185781; text-decoration: underline; text-underline-offset: 0.12em; }
+    </style>
+  </head>
+  <body>
+    <!-- Editable Chinese CV. Print with the page's CSS size and browser headers/footers off. -->
+    <main>
+      <nav class="cv-nav" aria-label="简历链接">
+        <a href="zh.html">主页</a>
+        <a href="assets/jingyang-huang-cv-zh.pdf" type="application/pdf">下载 PDF</a>
+      </nav>
+      <header>
+        <h1>黄婧扬</h1>
+        <address>
+          数学科学学院<br>
+          北京大学<br>
+          <a href="mailto:jyhuang03@stu.pku.edu.cn">jyhuang03@stu.pku.edu.cn</a><br>
+          <a href="https://mistyhuang03.github.io/">mistyhuang03.github.io</a>
+        </address>
+      </header>
+
+      <section>
+        <h2>教育经历</h2>
+        <p><strong>北京大学</strong></p>
+        <div class="entry detail">
+          <p class="dated"><strong>计算数学专业博士生</strong><span class="date">2025—至今</span></p>
+          <p>指导教师：邵嗣烘</p>
+          <p>研究方向：高维偏微分方程的随机粒子方法。</p>
+        </div>
+        <div class="entry detail">
+          <p class="dated"><strong>信息与计算科学专业，理学学士</strong><span class="date">2021—2025</span></p>
+          <p>荣誉毕业生，应用数学与统计拔尖计划。</p>
+          <p>毕业论文：《求解 Wigner 动力学的预估-矫正神经网络方法》。</p>
+          <p>该论文工作获本科生科研展示奖。</p>
+        </div>
+      </section>
+
+      <section>
+        <h2>论文与预印本</h2>
+        <div class="publication entry">
+          <p><a href="https://arxiv.org/abs/2611.20426"><strong>Efficient scheduling of particle annihilation for long-time Wigner simulations</strong></a></p>
+          <div class="detail">
+            <p><strong>黄婧扬</strong>、邵嗣烘、张宇轩</p>
+            <p>预印本，<a href="https://arxiv.org/abs/2611.20426">arXiv:2611.20426</a>，2026。</p>
+          </div>
+        </div>
+        <div class="publication entry">
+          <p><a href="https://doi.org/10.4208/aamm.OA-2025-0150"><strong>Stochastic Particle Method with Birth-Death Dynamics</strong></a></p>
+          <div class="detail">
+            <p><strong>黄婧扬</strong>、雷正阳、邵嗣烘</p>
+            <p><em>Advances in Applied Mathematics and Mechanics</em>, <strong>18</strong>(6), 1860–1889, 2026。</p>
+          </div>
+        </div>
+        <div class="publication entry">
+          <p><a href="https://ccj.pku.edu.cn/article/info?aid=749989351395397"><strong>网络外部性下简单多数投票的均衡分析</strong></a></p>
+          <div class="detail">
+            <p>叶昊洋、<strong>黄婧扬</strong>、石凡奇</p>
+            <p>《经济科学》，<strong>47</strong>(5), 119–137，2025。</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>荣誉与奖励</h2>
+        <p class="entry dated"><span><a href="https://math.pku.edu.cn/yjs/yjsmd/bca68fa17913448b9d7373303cab30bd.htm"><strong>北京大学博士研究生校长奖学金</strong></a></span><span class="date">2026—2027</span></p>
+        <p class="entry dated"><span>北京地区普通高等学校优秀毕业生</span><span class="date">2025</span></p>
+        <div class="entry">
+          <p class="dated"><strong><a href="https://yau-contest.com/show-86-69.html">丘成桐大学生数学竞赛</a></strong><span class="date">2024</span></p>
+          <p class="detail">银奖（全国第二），林家翘奖（应用数学与计算数学）；</p>
+          <p class="detail">团体赛铜奖（北京大学）。</p>
+        </div>
+        <div class="entry">
+          <p class="dated"><span><strong>北京大学“挑战杯”特等奖</strong></span><span class="date">2024</span></p>
+          <p class="detail">因网络外部性下投票问题的合作研究获五四青年科学奖。</p>
+        </div>
+        <p class="entry dated"><span><a href="https://www.mcm.edu.cn/">全国大学生数学建模竞赛</a>全国二等奖</span><span class="date">2023</span></p>
+        <p class="entry dated"><span><a href="https://www.cms.org.cn/upload/editor/file/20201129/29103613863.pdf">第三十六届中国数学奥林匹克</a>银牌</span><span class="date">2020</span></p>
+      </section>
+
+      <section>
+        <h2>教学经历</h2>
+        <p><strong>北京大学数学科学学院，助教</strong></p>
+        <p class="detail dated"><span>数学分析 III：每两周一次习题课</span><span class="date">2026 年秋季</span></p>
+        <p class="detail dated"><span>数学分析 II：每周一次习题课</span><span class="date">2026 年春季</span></p>
+        <p class="detail dated"><span>数学分析 I：每周一次习题课</span><span class="date">2025 年秋季</span></p>
+      </section>
+
+      <section>
+        <h2>参加的会议与研讨班</h2>
+        <p class="entry dated"><span><a href="https://www.mathunion.org/icm/icm-2026">国际数学家大会（ICM）</a>，美国费城</span><span class="date">2026 年 7 月</span></p>
+        <div class="entry">
+          <p class="dated"><span><a class="workshop-report" href="https://www.huawei.com/en/media-center/tech-cares/2024/paris-math-masterclass">中法数学研讨会</a>，法国巴黎</span><span class="date">2024 年 9 月</span></p>
+          <p class="detail">华为拉格朗日数学与计算研究中心。</p>
+        </div>
+      </section>
+      <footer>更新于 2026 年 12 月</footer>
+    </main>
+  </body>
+</html>
